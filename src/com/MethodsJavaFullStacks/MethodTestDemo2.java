@@ -7,10 +7,11 @@ public class MethodTestDemo2 {
 	Scanner sc = new Scanner(System.in);
 
 	void addition() {
-		System.out.println("Addition Method Called");
-		int a = 10;
-		int b = 20;
-		System.out.println(a + b);
+		System.out.println("Enter value a");
+		int a = sc.nextInt();
+		System.out.println("Enter value b");
+		int b = sc.nextInt();
+		System.out.println("Additon : " + (a + b));
 	}
 
 	void subtraction() {
@@ -54,10 +55,6 @@ public class MethodTestDemo2 {
 		System.out.println("Main Method Started");
 		MethodTestDemo2 t = new MethodTestDemo2();
 		t.addition();
-		t.subtraction();
-		t.multiplication();
-		t.division();
-		t.modulus();
 		System.out.println("Main Method Ended");
 
 	}
