@@ -54,6 +54,32 @@ public class NaukriHrTestDemo {
 			return;
 
 		}
+
+		System.out.println("Enter your email");
+		String mail = sc.nextLine();
+
+		if (mail.contains("@") && mail.endsWith(".com") && mail.charAt(0) >= 'a' && mail.charAt(0) <= 'z') {
+			System.out.println("Email verified");
+
+		}
+
+		else {
+			System.out.println("Invalid Email");
+			return;
+
+		}
+
+		System.out.println("Enter Your Mobile Number");
+		String number = sc.nextLine();
+
+		if (number.length() == 10 || number.charAt(0) == '9' || number.charAt(0) == '6' || number.charAt(0) == '7') {
+
+			System.out.println("Mobile number Valid");
+		} else {
+			System.out.println("Enter a valid number");
+			return;
+		}
+
 		System.out.println("--------Main Method Ended------");
 
 	}
