@@ -1,0 +1,9 @@
+package com.logicalStatements;
+
+public class PrintDemo {
+	public static void main(String[] args) {
+		for (int i = 1; i <= 10; i++) {
+			System.out.println("NUMBER " + i);
+		}
+	}
+}
