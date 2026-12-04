@@ -80,6 +80,37 @@ public class NaukriHrTestDemo {
 			return;
 		}
 
+		System.out.println("Enter your Location  ");
+		String Loc = sc.next();
+
+		if (Loc.equalsIgnoreCase("Hyderabad") || Loc.equalsIgnoreCase("Mumbai") || Loc.equalsIgnoreCase("Banglore")
+				|| Loc.equalsIgnoreCase("pune")) {
+			System.out.println("You Can apply further");
+
+		} else {
+			System.out.println("Sorry we cannot hire from your location");
+			return;
+		}
+
+		System.out.println("Wiling to Relocate");
+		String Reloc = sc.next();
+
+		if (Loc.equalsIgnoreCase("yes")) {
+		}
+
+		System.out.println("Notice Peroid");
+		int np = sc.nextInt();
+
+		if (np >= 30) {
+		}
+
+		System.out.println("Enter the expected salary");
+		int sal = sc.nextInt();
+		if (sal >= 10) {
+			System.out.println("Great Entry level package");
+
+		}
+
 		System.out.println("--------Main Method Ended------");
 
 	}
